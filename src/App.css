@@ -1,0 +1,86 @@
+body {
+  background-color: #bebdbc54;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+
+section {
+  background-color: white;
+  border-radius: 8px;
+  margin: 20px auto;
+  padding: 15px 20px;
+  width : 90%;
+  max-width: 100%;
+}
+
+
+h1 {
+  background-color: #0c0574;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin: 0;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px 0;
+  margin: 0;
+  background-color: #0c0574;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+
+h2 {
+  color: #0c0574;
+  text-align: center;
+}
+
+h3 {
+  color: rgb(160, 0, 0);
+  text-align: left;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #0c0574;
+}
+
+
+img {
+  height: auto;
+  border-radius: 7%;
+  margin: 5px;
+}
+
+
+
+
+/* The site wouldn't be completly centered, so I had to use LLM to figure out how to edit the root */
+
+html, body, #root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  max-width: none; 
+}
+
+body {
+  display: block;
+}
